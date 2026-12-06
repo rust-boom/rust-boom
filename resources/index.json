@@ -1,5 +1,13 @@
 [
   {
+    "id": "agent-primitives",
+    "title": "Agent Primitives (ap)",
+    "category": "applications/analysis",
+    "url": "https://github.com/xgbtxy/ap",
+    "status": "active",
+    "path": "resources/applications/analysis/agent-primitives.md"
+  },
+  {
     "id": "applications-analysis-001",
     "title": "cloc-rs",
     "category": "applications/analysis",

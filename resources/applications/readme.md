@@ -72,6 +72,7 @@
 
 | 资源 | ID | 状态 | Star 数 / 开源协议 |
 | --- | --- | --- | --- |
+| [Agent Primitives (ap)](analysis/agent-primitives.md) | `agent-primitives` | 维护中 | ![stars](https://img.shields.io/github/stars/xgbtxy/ap?style=flat) ![GitHub](https://img.shields.io/github/license/xgbtxy/ap) |
 | [cloc-rs](analysis/applications-analysis-001.md) | `applications-analysis-001` | 待确认 | ![stars](https://img.shields.io/github/stars/ltoddy/cloc-rs?style=flat) ![GitHub](https://img.shields.io/github/license/ltoddy/cloc-rs) |
 
 <a id="database"></a>

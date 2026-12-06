@@ -79,7 +79,7 @@
 | [终端](applications/readme.md#terminal) | 1 |
 | [远程控制](applications/readme.md#remote) | 1 |
 | [Git 工具](applications/readme.md#git) | 1 |
-| [代码分析](applications/readme.md#analysis) | 1 |
+| [代码分析](applications/readme.md#analysis) | 2 |
 | [数据库服务](applications/readme.md#database) | 1 |
 | [操作系统](applications/readme.md#os) | 1 |
 | [语言引擎](applications/readme.md#compiler) | 1 |

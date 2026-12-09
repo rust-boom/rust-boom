@@ -115,6 +115,7 @@
 | --- | --- | --- | --- |
 | [RustScan](system/applications-system-001.md) | `applications-system-001` | 维护中 | ![stars](https://img.shields.io/github/stars/bee-san/RustScan?style=flat) ![GitHub](https://img.shields.io/github/license/bee-san/RustScan) |
 | [sniffnet](system/applications-system-002.md) | `applications-system-002` | 维护中 | ![stars](https://img.shields.io/github/stars/GyulyVGC/sniffnet?style=flat) ![GitHub](https://img.shields.io/github/license/GyulyVGC/sniffnet) |
+| [ZeroLog Migrate](system/zerolog-migrate.md) | `zerolog-migrate` | 维护中 | ![stars](https://img.shields.io/github/stars/ZerologCH/zerolog-migrate?style=flat) ![GitHub](https://img.shields.io/github/license/ZerologCH/zerolog-migrate) |
 
 <a id="video"></a>
 

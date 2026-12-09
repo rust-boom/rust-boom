@@ -1382,5 +1382,13 @@
     "url": "https://www.bilibili.com/video/BV1KT4y167f1?share_source=copy_web&vd_source=48cb37f6a16cf0feaf678d7beba9e00d",
     "status": "unknown",
     "path": "resources/learning/videos/video-008.md"
+  },
+  {
+    "id": "zerolog-migrate",
+    "title": "ZeroLog Migrate",
+    "category": "applications/system",
+    "url": "https://github.com/ZerologCH/zerolog-migrate",
+    "status": "active",
+    "path": "resources/applications/system/zerolog-migrate.md"
   }
 ]

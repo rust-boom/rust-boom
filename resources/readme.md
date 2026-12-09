@@ -84,7 +84,7 @@
 | [操作系统](applications/readme.md#os) | 1 |
 | [语言引擎](applications/readme.md#compiler) | 1 |
 | [搜索引擎](applications/readme.md#search) | 2 |
-| [系统工具](applications/readme.md#system) | 2 |
+| [系统工具](applications/readme.md#system) | 3 |
 | [视频工具](applications/readme.md#video) | 1 |
 | [翻译工具](applications/readme.md#translation) | 1 |
 

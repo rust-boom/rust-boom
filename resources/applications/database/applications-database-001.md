@@ -3,7 +3,7 @@ id: "applications-database-001"
 title: "cnosdb"
 category: "applications/database"
 url: "https://github.com/cnosdb/cnosdb/blob/main/README_CN.md"
-status: "unknown"
+status: "active"
 ---
 
 # cnosdb
@@ -18,10 +18,10 @@ status: "unknown"
 
 ## 维护情况与资料核验
 
-- 核验日期：2026-10-13。
+- 核验日期：2026-12-14。
 
-已读取当前 README并核对主题；默认分支最近公开提交为 2025-09-26。本次未取得足够的当前维护证据，保留 unknown；提交较少不能证明已经停止维护。
+已读取当前 README，核对资源用途，确认仓库未归档，且 2026-10-23 仍有公开维护提交（含 version 2.5.0），标为 active。
 
 - [主仓库状态](https://api.github.com/repos/cnosdb/cnosdb)。
 - [官方 README](https://github.com/cnosdb/cnosdb/blob/main/README_CN.md)。
-- [维护提交（2025-09-26，UTC）](https://github.com/cnosdb/cnosdb/commit/c7609432edfdefd5a442269af42a99d61d5e87c1)。
+- [维护提交（2026-10-23，UTC）](https://github.com/cnosdb/cnosdb/commit/14c13e32660d44f347462caa56a919d9a8259fc7)。

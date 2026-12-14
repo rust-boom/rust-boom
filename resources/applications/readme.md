@@ -80,7 +80,7 @@
 
 | 资源 | ID | 状态 | Star 数 / 开源协议 |
 | --- | --- | --- | --- |
-| [cnosdb](database/applications-database-001.md) | `applications-database-001` | 待确认 | ![stars](https://img.shields.io/github/stars/cnosdb/cnosdb?style=flat) ![GitHub](https://img.shields.io/github/license/cnosdb/cnosdb) |
+| [cnosdb](database/applications-database-001.md) | `applications-database-001` | 维护中 | ![stars](https://img.shields.io/github/stars/cnosdb/cnosdb?style=flat) ![GitHub](https://img.shields.io/github/license/cnosdb/cnosdb) |
 
 <a id="os"></a>
 

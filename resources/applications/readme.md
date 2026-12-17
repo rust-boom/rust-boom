@@ -57,6 +57,7 @@
 | 资源 | ID | 状态 | Star 数 / 开源协议 |
 | --- | --- | --- | --- |
 | [Rustdesk](remote/applications-remote-001.md) | `applications-remote-001` | 维护中 | ![stars](https://img.shields.io/github/stars/rustdesk/rustdesk?style=flat) ![GitHub](https://img.shields.io/github/license/rustdesk/rustdesk) |
+| [computer-use-mini](remote/computer-use-mini.md) | `computer-use-mini` | 维护中 | ![stars](https://img.shields.io/github/stars/joenayer/computer-use-mini?style=flat) ![GitHub](https://img.shields.io/github/license/joenayer/computer-use-mini) |
 
 <a id="git"></a>
 

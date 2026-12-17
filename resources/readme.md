@@ -77,7 +77,7 @@
 | [编辑器](applications/readme.md#editors) | 4 |
 | [笔记与协作](applications/readme.md#productivity) | 1 |
 | [终端](applications/readme.md#terminal) | 1 |
-| [远程控制](applications/readme.md#remote) | 1 |
+| [远程控制](applications/readme.md#remote) | 2 |
 | [Git 工具](applications/readme.md#git) | 1 |
 | [代码分析](applications/readme.md#analysis) | 1 |
 | [数据库服务](applications/readme.md#database) | 1 |

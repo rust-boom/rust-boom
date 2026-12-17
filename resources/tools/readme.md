@@ -30,6 +30,7 @@
 
 | 资源 | ID | 状态 | Star 数 / 开源协议 |
 | --- | --- | --- | --- |
+| [Diting](frontend/diting.md) | `diting` | 维护中 | ![stars](https://img.shields.io/github/stars/yinnho/diting?style=flat) ![GitHub](https://img.shields.io/github/license/yinnho/diting) |
 | [Deno](frontend/tools-frontend-001.md) | `tools-frontend-001` | 维护中 | ![stars](https://img.shields.io/github/stars/denoland/deno?style=flat) ![GitHub](https://img.shields.io/github/license/denoland/deno) |
 | [SWC](frontend/tools-frontend-002.md) | `tools-frontend-002` | 维护中 | ![stars](https://img.shields.io/github/stars/swc-project/swc?style=flat) ![GitHub](https://img.shields.io/github/license/swc-project/swc) |
 | [Parcel](frontend/tools-frontend-003.md) | `tools-frontend-003` | 维护中 | ![stars](https://img.shields.io/github/stars/parcel-bundler/parcel?style=flat) ![GitHub](https://img.shields.io/github/license/parcel-bundler/parcel) |

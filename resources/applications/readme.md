@@ -22,6 +22,7 @@
 | 资源 | ID | 状态 | Star 数 / 开源协议 |
 | --- | --- | --- | --- |
 | [vector](observability/applications-observability-001.md) | `applications-observability-001` | 维护中 | ![stars](https://img.shields.io/github/stars/vectordotdev/vector?style=flat) ![GitHub](https://img.shields.io/github/license/vectordotdev/vector) |
+| [LogBrew CLI](observability/logbrew-cli.md) | `logbrew-cli` | 维护中 | ![stars](https://img.shields.io/github/stars/LogBrewCo/cli?style=flat) ![GitHub](https://img.shields.io/github/license/LogBrewCo/cli) |
 
 <a id="editors"></a>
 

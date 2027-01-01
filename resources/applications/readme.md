@@ -97,6 +97,7 @@
 | 资源 | ID | 状态 | Star 数 / 开源协议 |
 | --- | --- | --- | --- |
 | [Starlight](compiler/applications-compiler-001.md) | `applications-compiler-001` | 待确认 | ![stars](https://img.shields.io/github/stars/Starlight-JS/starlight?style=flat) ![GitHub](https://img.shields.io/github/license/Starlight-JS/starlight) |
+| [Maraca](compiler/maraca.md) | `maraca` | 维护中 | ![stars](https://img.shields.io/github/stars/apenugon/maraca?style=flat) ![GitHub](https://img.shields.io/github/license/apenugon/maraca) |
 
 <a id="search"></a>
 

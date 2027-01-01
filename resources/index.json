@@ -1240,6 +1240,14 @@
     "path": "resources/libraries/web/libraries-web-006.md"
   },
   {
+    "id": "maraca",
+    "title": "Maraca",
+    "category": "applications/compiler",
+    "url": "https://github.com/apenugon/maraca",
+    "status": "active",
+    "path": "resources/applications/compiler/maraca.md"
+  },
+  {
     "id": "news-001",
     "title": "Linux 内核将引入 Rust，Linus：以防此事搞砸了我又发脾气，先给大家道个歉-51CTO.COM",
     "category": "community/news",

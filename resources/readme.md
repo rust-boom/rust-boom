@@ -82,7 +82,7 @@
 | [代码分析](applications/readme.md#analysis) | 1 |
 | [数据库服务](applications/readme.md#database) | 1 |
 | [操作系统](applications/readme.md#os) | 1 |
-| [语言引擎](applications/readme.md#compiler) | 1 |
+| [语言引擎](applications/readme.md#compiler) | 2 |
 | [搜索引擎](applications/readme.md#search) | 2 |
 | [系统工具](applications/readme.md#system) | 2 |
 | [视频工具](applications/readme.md#video) | 1 |
